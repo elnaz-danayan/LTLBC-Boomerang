@@ -1,10 +1,10 @@
 # 🔑 Key Recovery & Dependency Tracking
 
-Welcome to the **Key Recovery** branch of this repository. This branch contains the automated tools and scripts used to evaluate the key recovery phase of our boomerangcryptanalysis, with a specific focus on calculating exact key-bit dependencies.
+Welcome to the **Key Recovery** directory of this repository. This directory contains the automated tools and scripts used to evaluate the key recovery phase of our boomerangcryptanalysis, with a specific focus on calculating exact key-bit dependencies.
 
 ---
 
-## 📁 Branch Structure
+## 📁 Directory Structure
 
 Below is an overview of the scripts included in this directory and their respective roles in the attack complexity evaluation:
 
